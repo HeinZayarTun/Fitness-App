@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FitnessApp</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="ApiKey">AIzaSyBISfpLL3Z0dpFj-ndVky21KumoFDgM5Bg</string>
+</resources>
